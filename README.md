@@ -1,5 +1,5 @@
 # UV-Light-Box
-This light box is for Corning 3603 8X12 well plate, consisting of UI, source code, Arduino sketch and KiCad files.
+This light box is for conducting multiple chemical reactions with different UV light (365nm) flux in Corning 3603 8X12 well plate, consisting of UI, source code, Arduino sketch and KiCad files.
 The UV LEDs are on PCB and will be controlled by a Computer through an Arduino UNO R3. The UI is there to take input from user and accordingly control LEDs.
 Capabilities:
 The UI is able to take input from user about %age brightness of each LED. The brightness control is implemented by pulse width modulation (PWM). It also record time elapsed since the UV Light Box was last turned ON and also provides information about average brightness for each LED. Upon turning off, the UV Light Box saves all the information in a .txt file.
